@@ -1,0 +1,158 @@
+{
+  "replacement_rules": [
+    {
+      "name": "icon",
+      "replace_ids": [
+        18766864081
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 116281629463212
+    },
+    {
+      "name": "remove",
+      "replace_ids": [
+        18757931977,
+        18757931809,
+        18757931681,
+        18757932455,
+        18757931426,
+        18757932980,
+        18757932665,
+        18757931246,
+        18757933743,
+        18757932166,
+        18757931043,
+        18757932830
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "bullet",
+      "replace_ids": [
+        18757933270
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/4ydf3ar/rivals-fleasion/raw/refs/heads/main/Assets/Crystal%20Sniper/crystalsniper_bullet.obj"
+    },
+    {
+      "name": "bolt",
+      "replace_ids": [
+        18757933505
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/4ydf3ar/rivals-fleasion/raw/refs/heads/main/Assets/Crystal%20Sniper/crystalsniper_bolt.obj"
+    },
+    {
+      "name": "body",
+      "replace_ids": [
+        18757932285
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/4ydf3ar/rivals-fleasion/raw/refs/heads/main/Assets/Crystal%20Sniper/crystalsniper_body.obj"
+    },
+    {
+      "name": "mag",
+      "replace_ids": [
+        18757930805
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/4ydf3ar/rivals-fleasion/raw/refs/heads/main/Assets/Crystal%20Sniper/crystalsniper_mag.obj"
+    },
+    {
+      "name": "scope 1",
+      "replace_ids": [
+        13466088854
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 84279822341983
+    },
+    {
+      "name": "scope 2",
+      "replace_ids": [
+        85501091107884
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 94254593695793
+    },
+    {
+      "name": "equip",
+      "replace_ids": [
+        13269929260
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 114868703319823
+    },
+    {
+      "name": "idle",
+      "replace_ids": [
+        13269931582
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 90460597792758
+    },
+    {
+      "name": "sprint",
+      "replace_ids": [
+        13321899382
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 70476024365071
+    },
+    {
+      "name": "inspect",
+      "replace_ids": [
+        13269934368
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 121942566159908
+    },
+    {
+      "name": "shoot1",
+      "replace_ids": [
+        13269963346
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 113104627288575
+    },
+    {
+      "name": "reload",
+      "replace_ids": [
+        13642104835
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 139068608446701
+    },
+    {
+      "name": "reload empty",
+      "replace_ids": [
+        13269951125
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 104855582700688
+    },
+    {
+      "name": "shoot1 sfx",
+      "replace_ids": [
+        18763645923
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 117397447387272
+    }
+  ]
+}
